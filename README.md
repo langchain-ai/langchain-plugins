@@ -97,13 +97,21 @@ at your regional host per the
 
 The skill plugins track their upstream LangChain releases and are refreshed
 automatically, so installing from this marketplace keeps you on the latest
-published versions. Run your agent's marketplace **update** command periodically
-to pick up new releases:
+published versions. Run your agent's **update** command periodically to pick up
+new releases:
 
 ```
-dcode plugin marketplace update langchain-plugins
+dcode plugin update                                    # dcode
 /plugin marketplace update langchain-plugins           # Claude Code
 codex plugin marketplace upgrade langchain-plugins     # OpenAI Codex
+```
+
+If you installed `langchain-skills` with dcode before it had a version number,
+`dcode plugin update` skips it and still reports that everything is up to date.
+Run this once to fix it:
+
+```
+dcode plugin reinstall langchain-skills@langchain-plugins
 ```
 
 [dcode]: https://docs.langchain.com/oss/python/deepagents/code/overview
