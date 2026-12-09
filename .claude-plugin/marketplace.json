@@ -18,12 +18,6 @@
       "author": { "name": "LangChain" }
     },
     {
-      "name": "langchain-mcp",
-      "source": "./plugins/langchain-mcp",
-      "description": "LangChain Docs and Reference MCP servers for live documentation and API lookups.",
-      "author": { "name": "LangChain" }
-    },
-    {
       "name": "langsmith-mcp",
       "source": "./plugins/langsmith-mcp",
       "description": "LangSmith remote MCP server (OAuth) for querying traces, datasets, prompts, and experiments.",
