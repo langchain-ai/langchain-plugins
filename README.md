@@ -9,11 +9,10 @@ Works with **[dcode]**, **Claude Code**, and **OpenAI Codex**.
 
 ## What's inside
 
-| Plugin                 | What you get                                                                                                                           | Use it when                                                          |
-| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| **`langchain-skills`** | Skills for building agents with LangChain, LangGraph, and Deep Agents, and for tracing, evaluating, and monitoring them with LangSmith | You're writing or debugging LangChain / LangGraph / Deep Agents code |
-| **`langchain-mcp`**    | Live **LangChain Docs** and **API Reference** MCP servers                                                                              | You want your agent to look up current docs and API signatures       |
-| **`langsmith-mcp`**    | The **LangSmith** MCP server — query your traces, datasets, prompts, and experiments from your agent                                   | You want your agent to read your LangSmith workspace                 |
+| Plugin                 | What you get                                                                                                                                                                                               | Use it when                                                          |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| **`langchain-skills`** | Skills for building agents with LangChain, LangGraph, and Deep Agents, and for tracing, evaluating, and monitoring them with LangSmith, plus the live **LangChain Docs** and **API Reference** MCP servers | You're writing or debugging LangChain / LangGraph / Deep Agents code |
+| **`langsmith-mcp`**    | The **LangSmith** MCP server — query your traces, datasets, prompts, and experiments from your agent                                                                                                       | You want your agent to read your LangSmith workspace                 |
 
 ## Install
 
@@ -45,7 +44,6 @@ Plugin IDs use the form `plugin-name@langchain-plugins`. Install any subset:
 
 ```
 dcode plugin install langchain-skills@langchain-plugins
-dcode plugin install langchain-mcp@langchain-plugins
 dcode plugin install langsmith-mcp@langchain-plugins
 ```
 
@@ -55,7 +53,6 @@ Then run `/reload` or start a new session.
 
 ```
 /plugin install langchain-skills@langchain-plugins
-/plugin install langchain-mcp@langchain-plugins
 /plugin install langsmith-mcp@langchain-plugins
 ```
 
@@ -63,7 +60,6 @@ Then run `/reload` or start a new session.
 
 ```
 codex plugin add langchain-skills@langchain-plugins
-codex plugin add langchain-mcp@langchain-plugins
 codex plugin add langsmith-mcp@langchain-plugins
 ```
 
